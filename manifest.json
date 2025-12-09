@@ -1,0 +1,23 @@
+{
+    "manifest_version": 3,
+    "name": "LPU WiFi Auto Login",
+    "version": "1.0",
+    "description": "Automatically logs into LPU WiFi portal.",
+    "permissions": [
+        "storage",
+        "activeTab"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://internet.lpu.in/*"
+            ],
+            "js": [
+                "content.js"
+            ]
+        }
+    ]
+}
